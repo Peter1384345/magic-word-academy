@@ -2,7 +2,7 @@
 
 > 魔法学院主题英语单词学习应用 · 游戏化背单词
 
-![License](https://img.shields.io/badge/license-MIT-blue)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
 ![Status](https://img.shields.io/badge/status-in_development-yellow)
 ![React](https://img.shields.io/badge/React-19-61dafb?logo=react)
 ![TypeScript](https://img.shields.io/badge/TypeScript-6-3178c6?logo=typescript)
@@ -119,4 +119,4 @@ npm run lint
 
 ## License
 
-[MIT](LICENSE)
+[MIT + No Capture License (MITNC-1.1)](LICENSE)
